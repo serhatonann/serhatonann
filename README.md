@@ -1,16 +1,44 @@
-## Hi there 👋
+# Mehmet Serhat Onan
 
-<!--
-**serhatonann/serhatonann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software & Robotics Coding Teacher · Chess Instructor**
 
-Here are some ideas to get you started:
+I teach, and I build. My work brings together programming, robotics and chess: breaking a problem down, thinking a few moves ahead and testing the idea.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+![Python](https://img.shields.io/badge/Python-1F3A5F?logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-1F3A5F?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-1F3A5F?logo=dart&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-1F3A5F)
+![C++](https://img.shields.io/badge/C%2B%2B-1F3A5F?logo=cplusplus&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-1F3A5F?logo=unity&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-1F3A5F?logo=arduino&logoColor=white)
+
+Also: HTML, CSS, JavaScript, Git, GitHub, PLC programming
+
+## Projects (being prepared for publication)
+
+| Project | Stack |
+|---|---|
+| Work-hours tracking app | Flutter, Dart |
+| Football game | Unity, C# |
+| LED and distance sensor projects | Arduino |
+| Apps and algorithm exercises | Python |
+
+## Teaching
+
+- Chess coaching and special education at **Okyanus Koleji** and **Girne Koleji**
+- MEB-approved chess instructor certificate
+
+## Selected training
+
+Arduino Programming · Introduction to AI with Python · Block-Based Robotics Coding · Basic Robotics and Coding · Web Content Management Systems · Child Development (0–72 months) · PLC
+
+## Education & language
+
+- Computer Programming, Pamukkale University
+- English (B2)
+
+## Contact
+
+[serhatonann@icloud.com](mailto:serhatonann@icloud.com)
